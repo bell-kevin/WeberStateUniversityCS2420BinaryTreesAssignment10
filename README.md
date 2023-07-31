@@ -171,7 +171,7 @@ the stack. Remember that to compute an exponent such as A^B, use pow(A,B) given 
 Tips for success:
 
 Don’t try to solve this all at once. For debugging, do not lazily just run step over debugging. Rather, carefully use step into and step
-over as this assignment uses recursion. While debugging, be acutely aware of exactly how far along the input string has processed and
+over as this project uses recursion. While debugging, be acutely aware of exactly how far along the input string has processed and
 how much of the tree has been created. This project is simply not the kind of project where you can solve without detailed
 debugging.
 
