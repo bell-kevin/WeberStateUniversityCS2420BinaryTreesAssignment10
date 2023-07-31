@@ -49,32 +49,59 @@ Implementation:
 The .h file is shown below. Your task is to implement all needed functions.
 
 struct Node
+
 {
+
 string data;
+
 Node* left{ nullptr };
+
 Node* right{ nullptr };
+
 };
+
 class TreeParser
+
 {
+
 public:
+
 ~TreeParser();
+
 void clear();
+
 void inOrderTraversal() const;
+
 void postOrderTraversal() const;
+
 void processExpression(string& expression);
+
 double computeAnswer();
+
 private:
+
 void clear(Node* p);
+
 void inOrderTraversal(Node* p) const;
+
 void postOrderTraversal(Node* p) const;
+
 bool isDigit(char c) const;
+
 bool isOperator(char c) const;
+
 void processExpression(Node* p);
+
 void computeAnswer(Node* ptr);
+
 Node* root{ nullptr };
+
 string expression;
+
 unsigned int position;
+
 stack<double> mathStack;
+
 };
 
 The details and purposes of the methods and data members are given below:
@@ -152,8 +179,11 @@ For example, string temp = ""; temp += myString.at(6); temp += myString.at(7); w
 This means the code will start with:
 
 void TreeParser::computeAnswer(Node* ptr){
+
 if (ptr) {
+
 computeAnswer(ptr->llink);
+
 computeAnswer(ptr->rlink);
 
 • The action part of postorder traversal is as follows:
